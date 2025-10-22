@@ -1,0 +1,31 @@
+<html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <title>Formularz zamówienia</title>
+</head>
+<body style="background-color: burlywood;">
+    <h1 style="text-align: center;"> obuwie męskie</h1>
+  <form>
+    <label for="model">Model:</label>
+    <select id="model" name="model">
+      <option value="0-23-45">0-23-45</option>
+      <option value="1-11-22">1-11-22</option>
+      <option value="A-12-34">A-12-34</option>
+    </select>
+
+    <label for="size">Rozmiar:</label>
+    <select id="size" name="size">
+      <option value="40">40</option>
+      <option value="41">41</option>
+      <option value="42">42</option>
+    </select>
+
+    <label for="quantity">Liczba par:</label>
+    <input id="quantity" name="quantity" type="text" inputmode="numeric" pattern="\d*" placeholder="0" />
+
+    <button type="submit">Zamów</button>
+  </form>
+
+</body>
+</html>
